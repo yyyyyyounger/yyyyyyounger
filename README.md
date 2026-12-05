@@ -17,8 +17,3 @@
 
 ![Static Badge](https://img.shields.io/badge/Arduino-black?logo=arduino&logoColor=white&color=%2300979D)
 ![Static Badge](https://img.shields.io/badge/Synology-black?logo=synology&logoColor=white)
-
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=yyyyyyounger)](https://github.com/anuraghazra/github-readme-stats)
-
-
