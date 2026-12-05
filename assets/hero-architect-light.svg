@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="168" viewBox="0 0 840 168" fill="none">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="840" y2="168" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f6f8fa"/>
+    </linearGradient>
+    <linearGradient id="accent-line-light" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1a7f37"/>
+      <stop offset="100%" stop-color="#1a7f37" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid-light" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#d0d7de" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect width="840" height="168" rx="12" fill="url(#bg-light)" stroke="#d0d7de" stroke-width="1"/>
+  <rect width="840" height="168" rx="12" fill="url(#grid-light)"/>
+  <rect x="36" y="34" width="3" height="100" rx="1.5" fill="#1a7f37"/>
+  <text x="56" y="48" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.6">PROFILE // YYYYYYOUNGER</text>
+  <text x="56" y="88" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.6">Rookie, LIN</text>
+  <text x="56" y="114" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">AI Researcher · Full-Stack &amp; Embedded Systems Builder</text>
+  <rect x="56" y="128" width="240" height="1.5" fill="url(#accent-line-light)"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" text-anchor="end">
+    <text x="802" y="54" fill="#1a7f37">● ACTIVE · 2,173 CONTRIBS / YR</text>
+    <text x="802" y="82" fill="#57606a">LOC  Macau · UTC+8</text>
+    <text x="802" y="102" fill="#57606a">EDU  ECE → AI @ UM</text>
+    <text x="802" y="122" fill="#57606a">WEB  umall.one</text>
+  </g>
+</svg>

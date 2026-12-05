@@ -65,14 +65,11 @@ I’m Rookie, LIN. My background is in electrical and computer engineering, and 
 
 ### Core Stack
 
-- **LLM agents** · LangChain and Ollama for local agents with tool calling, MCP and reusable Agent Skills across coding assistants, and OpenAI-compatible APIs for multimodal workflows.
-- **Machine learning & computer vision** · Python, PyTorch, OpenCV, and Ultralytics YOLO. My research uses diffusion models for image dehazing and Segment Anything (SAM) to evaluate downstream segmentation.
-- **Product & systems** · TypeScript, React, and React Native for web and mobile, plus C++ and Arduino for embedded work.
-
+<!-- Encode commas so GitHub keeps the full icon list in each srcset URL. -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,opencv,ts,js,react,cpp,java,androidstudio,arduino,matlab,git,githubactions&amp;perline=13&amp;theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,pytorch,opencv,ts,js,react,cpp,java,androidstudio,arduino,matlab,git,githubactions&amp;perline=13&amp;theme=light" />
-    <img alt="Python, PyTorch, OpenCV, TypeScript, JavaScript, React, C++, Java, Android Studio, Arduino, MATLAB, Git, and GitHub Actions" src="https://skillicons.dev/icons?i=py,pytorch,opencv,ts,js,react,cpp,java,androidstudio,arduino,matlab,git,githubactions&amp;perline=13&amp;theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://go-skill-icons.vercel.app/api/icons?i=python%2Cpytorch%2Copencv%2Clangchain%2Collama%2Cmcp%2Ctypescript%2Cjavascript%2Creact%2Ccpp%2Cjava%2Candroidstudio%2Carduino%2Cmatlab%2Cgit%2Cgithubactions&amp;perline=8&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=python%2Cpytorch%2Copencv%2Clangchain%2Collama%2Cmcp%2Ctypescript%2Cjavascript%2Creact%2Ccpp%2Cjava%2Candroidstudio%2Carduino%2Cmatlab%2Cgit%2Cgithubactions&amp;perline=8&amp;theme=light" />
+    <img alt="Python, PyTorch, OpenCV, LangChain, Ollama, MCP, TypeScript, JavaScript, React, C++, Java, Android Studio, Arduino, MATLAB, Git, and GitHub Actions" src="https://go-skill-icons.vercel.app/api/icons?i=python%2Cpytorch%2Copencv%2Clangchain%2Collama%2Cmcp%2Ctypescript%2Cjavascript%2Creact%2Ccpp%2Cjava%2Candroidstudio%2Carduino%2Cmatlab%2Cgit%2Cgithubactions&amp;perline=8&amp;theme=light" />
   </picture>
 </p>
